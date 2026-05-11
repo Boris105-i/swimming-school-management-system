@@ -1,0 +1,76 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="IzvestajEvidencijaKursaa" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c207d23e-86ed-489f-b46f-de8cbefb7933">
+	<parameter name="SUBREPORT_OBJ" class="net.sf.jasperreports.engine.JasperReport"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="idEvidencijaKursa" class="java.lang.Integer"/>
+	<field name="datumUpisa" class="java.sql.Date"/>
+	<field name="datumZavrsetka" class="java.sql.Date"/>
+	<field name="ukupnoTrajanje" class="java.lang.Integer"/>
+	<field name="ukupnaCena" class="java.lang.Double"/>
+	<field name="instruktor" class="java.lang.Object"/>
+	<field name="ucenik" class="java.lang.Object"/>
+	<field name="stavke" class="java.util.List"/>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch">
+		<element kind="staticText" uuid="e4b3d615-85cb-44f9-ac60-beb388e7b80f" x="160" y="24" width="310" height="30" fontSize="22.0" bold="true">
+			<text><![CDATA[Izvestaj evidencije kursa]]></text>
+		</element>
+	</title>
+	<pageHeader height="35" splitType="Stretch"/>
+	<columnHeader height="115" splitType="Stretch">
+		<element kind="staticText" uuid="a30e520c-2d9f-4367-9a91-67e81560f631" x="21" y="14" width="100" height="30" fontSize="13.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Datum upisa]]></text>
+		</element>
+		<element kind="staticText" uuid="f2a68d45-899b-4e7d-94f7-72ff8f591e8f" x="140" y="14" width="140" height="30" fontSize="13.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Datum zavrsetka]]></text>
+		</element>
+		<element kind="staticText" uuid="999350df-c415-4d18-9146-8d3121986263" x="300" y="14" width="110" height="30" fontSize="13.0" bold="true" hTextAlign="Right">
+			<text><![CDATA[Ukupno trajanje]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="staticText" uuid="15d5b869-9f32-4899-b1f2-d8c46477d9e7" x="430" y="14" width="100" height="30" fontSize="13.0" bold="true" hTextAlign="Right">
+			<text><![CDATA[Ukupna cena]]></text>
+		</element>
+		<element kind="line" uuid="b02514d0-e779-4e58-a86c-642c684411f2" x="-20" y="110" width="595" height="1"/>
+	</columnHeader>
+	<detail>
+		<band height="125" splitType="Stretch">
+			<element kind="textField" uuid="edd64f39-321e-4216-8758-2d7b1a63f7b5" x="21" y="40" width="100" height="30" fontSize="12.0" pattern="dd.MM.yyyy" hTextAlign="Center">
+				<expression><![CDATA[$F{datumUpisa}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="50f76468-1e2e-4b90-85c6-2db09c858368"/>
+			</element>
+			<element kind="textField" uuid="9e5eb4c6-e296-48f6-b8f8-e94f0117f55a" x="140" y="40" width="140" height="30" fontSize="12.0" pattern="dd.MM.yyyy" hTextAlign="Center">
+				<expression><![CDATA[$F{datumZavrsetka}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="f6c564f8-fdf0-4134-b256-750e28d6c079"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="textField" uuid="1ffda2c3-92e3-4bc8-b758-191c794cebcf" x="300" y="40" width="110" height="30" fontSize="12.0" hTextAlign="Right">
+				<expression><![CDATA[$F{ukupnoTrajanje}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="3d227d6e-3393-4089-a108-6513c7373077"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			</element>
+			<element kind="textField" uuid="faca6fc4-94f0-4c30-a928-1438064d851b" x="430" y="40" width="100" height="30" fontSize="12.0" hTextAlign="Right">
+				<expression><![CDATA[$F{ukupnaCena}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="591a9d0a-6183-4b5d-b212-ae9b01d65f8e"/>
+			</element>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="250" splitType="Stretch">
+		<element kind="staticText" uuid="bbd7d6c8-564f-475e-8457-c575128b2800" x="191" y="10" width="173" height="30" fontSize="14.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Stavke evidencije kursa]]></text>
+		</element>
+		<element kind="subreport" uuid="006128a8-968f-4ebb-a2ae-3c443400d5b9" x="0" y="45" width="560" height="195">
+			<parametersMapExpression><![CDATA[new java.util.HashMap($P{REPORT_PARAMETERS_MAP})]]></parametersMapExpression>
+			<dataSourceExpression><![CDATA[new net.sf.jasperreports.engine.JREmptyDataSource()]]></dataSourceExpression>
+			<expression><![CDATA[$P{SUBREPORT_OBJ}]]></expression>
+			<parameter name="listaStavki">
+				<expression><![CDATA[$F{stavke}]]></expression>
+			</parameter>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</summary>
+</jasperReport>

@@ -1,0 +1,116 @@
+<!-- Created with Jaspersoft Studio version 7.0.3.final using JasperReports Library version 7.0.3-41034ca841d452f3305ba55b9042260aaa1ab5dd  -->
+<jasperReport name="StavkaEvidencijeKursa" language="java" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="76bb9b6f-a883-48d8-8988-acd3ec22d42d">
+	<parameter name="listaStavki" class="java.util.List"/>
+	<query language="sql"><![CDATA[]]></query>
+	<field name="rb" class="java.lang.Integer"/>
+	<field name="datumPrisustva" class="java.sql.Date"/>
+	<field name="ocena" class="java.lang.Integer"/>
+	<field name="trajanje" class="java.lang.Integer"/>
+	<field name="brojTreninga" class="java.lang.Integer"/>
+	<field name="cena" class="java.lang.Double"/>
+	<field name="cenaStavke" class="java.lang.Double"/>
+	<background splitType="Stretch"/>
+	<title height="79" splitType="Stretch"/>
+	<pageHeader height="35" splitType="Stretch"/>
+	<columnHeader height="53" splitType="Stretch">
+		<element kind="staticText" uuid="2e0eea45-040a-4acb-b4fa-14ea5b166743" x="10" y="6" width="35" height="25" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Rb]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+		</element>
+		<element kind="staticText" uuid="2b3ac278-41d2-48d9-a571-6c7f1215e5ef" x="60" y="6" width="100" height="25" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Datum prisustva]]></text>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="f4194995-0776-4cc0-96f6-1f4ce4081a05" x="170" y="6" width="50" height="25" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Ocena]]></text>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="6646d460-412e-496a-a86d-a7a5f5ce054a" x="230" y="6" width="60" height="25" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Trajanje]]></text>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="4d038eec-45df-4cd1-91ff-ac0b66063bdc" x="300" y="6" width="80" height="25" fontSize="12.0" bold="true" hTextAlign="Center">
+			<text><![CDATA[Broj treninga]]></text>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="e045a784-666a-463f-920a-08a4bc78a7a4" x="390" y="6" width="50" height="25" fontSize="12.0" bold="true" hTextAlign="Right">
+			<text><![CDATA[Cena]]></text>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.width" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<element kind="staticText" uuid="781dce16-9118-423b-879e-187c9a92b0b3" x="450" y="6" width="80" height="25" fontSize="12.0" bold="true" hTextAlign="Right">
+			<text><![CDATA[Cena stavke]]></text>
+			<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</element>
+		<property name="com.jaspersoft.studio.unit.height" value="px"/>
+	</columnHeader>
+	<detail>
+		<band height="80" splitType="Stretch">
+			<element kind="textField" uuid="b4708c3c-ff31-4bed-a0f0-8c6a3897de5b" x="10" y="12" width="35" height="23" hTextAlign="Center">
+				<expression><![CDATA[$F{rb}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="2471cbfe-fb93-44f2-bf69-7fc0704db4be"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+			</element>
+			<element kind="textField" uuid="01534615-afea-4ac1-93e3-89300c2935c5" x="60" y="12" width="100" height="23" pattern="dd.MM.yyyy" hTextAlign="Center">
+				<expression><![CDATA[$F{datumPrisustva}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e787f8a6-7226-4c5a-8ae7-ea86222a1c31"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="7df9f148-78d4-47ae-9e77-90b6740b7a48" x="170" y="12" width="50" height="23" hTextAlign="Center">
+				<expression><![CDATA[$F{ocena}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="7cd82993-0bde-462b-8c12-f8c91812fa57"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="a4bda8b7-0190-4fee-a7bb-733f120314af" x="230" y="12" width="60" height="23" hTextAlign="Center">
+				<expression><![CDATA[$F{trajanje}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="e78fbfb1-eb07-489b-a867-e7ae39bfa5a4"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="6012aab4-16c6-467a-aa25-6410d301716a" x="300" y="12" width="80" height="23" hTextAlign="Center">
+				<expression><![CDATA[$F{brojTreninga}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a7532d20-b8a5-4338-9893-58026a74e2d4"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+			</element>
+			<element kind="textField" uuid="33ae998e-56cd-4b11-b6f1-21b71cce4b4c" x="390" y="12" width="50" height="23" pattern="#,##0.00" hTextAlign="Right">
+				<expression><![CDATA[$F{cena}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="177ea8db-959b-4b2a-bc07-f0fde3118827"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="textField" uuid="723beadb-f79b-4dc1-a943-e1dfeb25f34f" x="450" y="12" width="80" height="23" pattern="#,##0.00" hTextAlign="Right">
+				<expression><![CDATA[$F{cenaStavke}]]></expression>
+				<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6d68e150-1d80-4cbd-951f-141519ad32b7"/>
+				<property name="com.jaspersoft.studio.unit.x" value="px"/>
+				<property name="com.jaspersoft.studio.unit.y" value="px"/>
+				<property name="com.jaspersoft.studio.unit.width" value="px"/>
+				<property name="com.jaspersoft.studio.unit.height" value="px"/>
+			</element>
+			<element kind="line" uuid="a8e34d91-96fa-4a64-a959-1ca54ee37174" x="-20" y="0" width="595" height="1"/>
+			<property name="com.jaspersoft.studio.unit.height" value="px"/>
+		</band>
+	</detail>
+	<columnFooter height="45" splitType="Stretch"/>
+	<pageFooter height="54" splitType="Stretch"/>
+	<summary height="42" splitType="Stretch"/>
+</jasperReport>

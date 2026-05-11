@@ -1,0 +1,21 @@
+# Java / NetBeans
+build/
+dist/
+nbproject/private/
+*.class
+*.jar
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Config files with local paths or passwords
+config/*.properties
+config/*.config
