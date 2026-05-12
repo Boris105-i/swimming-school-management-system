@@ -6,6 +6,17 @@ The application was developed as a graduation project at the Faculty of Organiza
 
 ---
 
+## Features
+
+- Desktop client-server architecture
+- Multi-user support using threads
+- Socket-based communication
+- CRUD operations
+- Report generation with JasperReports
+- Unit testing with JUnit
+
+---
+
 ## Project Structure
 
 The system is organized into three NetBeans projects:
@@ -18,7 +29,7 @@ The system is organized into three NetBeans projects:
 
 ## Technologies
 
-- Java
+- Java 23
 - Java Swing
 - MySQL
 - JDBC
@@ -27,6 +38,7 @@ The system is organized into three NetBeans projects:
 - JasperReports
 - JUnit
 - NetBeans IDE
+- SQLyog
 
 ---
 
@@ -105,12 +117,6 @@ The application uses JasperReports for generating reports related to swimming sc
 ## Testing
 
 JUnit was used for testing selected server-side functionalities and business logic operations within the application.
-
----
-
-## Screenshots
-
-Screenshots will be added soon.
 
 ---
 
